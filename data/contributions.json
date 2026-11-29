@@ -1,12 +1,12 @@
 {
  "user": "Natalio-R",
- "generated": "2026-11-28",
- "total": 736,
- "current_streak": 58,
- "longest_streak": 58,
+ "generated": "2026-11-29",
+ "total": 740,
+ "current_streak": 59,
+ "longest_streak": 59,
  "longest_streak_range": [
   "2026-10-02",
-  "2026-11-28"
+  "2026-11-29"
  ],
  "best_day": {
   "date": "2026-11-05",
@@ -25,44 +25,9 @@
   "2026-08": 14,
   "2026-09": 83,
   "2026-10": 196,
-  "2026-11": 386
+  "2026-11": 390
  },
  "days": [
-  {
-   "date": "2025-11-23",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-24",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-25",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-26",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-27",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-28",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-29",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2025-11-30",
    "count": 0,
@@ -1880,7 +1845,12 @@
   },
   {
    "date": "2026-11-28",
-   "count": 6,
+   "count": 7,
+   "level": 1
+  },
+  {
+   "date": "2026-11-29",
+   "count": 3,
    "level": 1
   }
  ]
