@@ -1,12 +1,12 @@
 {
  "user": "Natalio-R",
- "generated": "2026-12-06",
- "total": 784,
- "current_streak": 65,
- "longest_streak": 65,
+ "generated": "2026-12-08",
+ "total": 794,
+ "current_streak": 67,
+ "longest_streak": 67,
  "longest_streak_range": [
   "2026-10-02",
-  "2026-12-05"
+  "2026-12-07"
  ],
  "best_day": {
   "date": "2026-11-05",
@@ -25,7 +25,7 @@
   "2026-09": 83,
   "2026-10": 196,
   "2026-11": 408,
-  "2026-12": 26
+  "2026-12": 36
  },
  "days": [
   {
@@ -1850,6 +1850,16 @@
   },
   {
    "date": "2026-12-06",
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-12-07",
+   "count": 9,
+   "level": 1
+  },
+  {
+   "date": "2026-12-08",
    "count": 0,
    "level": 0
   }
